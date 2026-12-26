@@ -1,3 +1,7 @@
+    Checking cpufeatures v0.3.2
+    Checking libc v0.2.192
+    Checking chacha20 v0.10.2
+    Checking getrandom v0.4.4
     Checking rand v0.10.5
     Checking Guessing v0.1.0 (/home/rounak/Desktop/Rusty/Guessing)
-    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.53s
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.95s
