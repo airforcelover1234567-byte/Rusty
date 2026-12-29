@@ -6,17 +6,20 @@ fn main(){
     println!("Game to guess a number");
     let secret_number=rand::rng().random_range(1..=100);
 
-    println!("Please input your guess");
-    let mut guess=String::new();
-    io::stdin().read_line(&mut guess).expect("Failed to read the line");
+    loop{
 
-    let guess:u32=guess.trim().parse().expect("Failed");
+        println!("Please input your guess");
+        let mut guess=String::new();
+        io::stdin().read_line(&mut guess).expect("Failed to read the line");
 
-    println!("You have guessed {guess}");
+        let guess:u32=guess.trim().parse().expect("Failed");
 
-    match guess.cmp(&secret_number){
-        Ordering::Less => println!("Too small"),
-        Ordering::Equal => println!("Congratulations. You have guessed the correct number"),
-        Ordering::Greater => println!(" Too big"),
+        println!("You have guessed {guess}");
+
+        match guess.cmp(&secret_number){
+            Ordering::Less => println!("Too small"),
+            Ordering::Equal => println!("Congratulations. You have guessed the correct number"),
+            Ordering::Greater => println!(" Too big"),
+        }
     }
 }
