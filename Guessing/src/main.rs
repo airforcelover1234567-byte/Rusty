@@ -1,5 +1,6 @@
 use std::io;
 use rand::prelude::*;
+use std::cmp::Ordering;
 
 fn main(){
     println!("Game to guess a number");
@@ -9,5 +10,13 @@ fn main(){
     let mut guess=String::new();
     io::stdin().read_line(&mut guess).expect("Failed to read the line");
 
+    let guess:u32=guess.trim().parse().expect("Failed");
+
     println!("You have guessed {guess}");
+
+    match guess.cmp(&secret_number){
+        Ordering::Less => println!("Too small"),
+        Ordering::Equal => println!("Congratulations. You have guessed the correct number"),
+        Ordering::Greater => println!(" Too big"),
+    }
 }
