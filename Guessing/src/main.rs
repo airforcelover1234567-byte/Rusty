@@ -7,7 +7,6 @@ fn main(){
     let secret_number=rand::rng().random_range(1..=100);
 
     loop{
-
         println!("Please input your guess");
         let mut guess=String::new();
         io::stdin().read_line(&mut guess).expect("Failed to read the line");
@@ -18,7 +17,10 @@ fn main(){
 
         match guess.cmp(&secret_number){
             Ordering::Less => println!("Too small"),
-            Ordering::Equal => println!("Congratulations. You have guessed the correct number"),
+            Ordering::Equal => {
+                println!("Congratulations. You have guessed the correct number");
+                break;
+            },
             Ordering::Greater => println!(" Too big"),
         }
     }
