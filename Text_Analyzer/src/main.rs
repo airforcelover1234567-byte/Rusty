@@ -14,7 +14,6 @@ fn words(s:&str) -> usize{
         }
     }
     vec.len()+1
-    
 }
 
 fn main() {
