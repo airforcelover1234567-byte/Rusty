@@ -1,4 +1,2 @@
     Checking Dingling v0.1.0 (/home/rounak/Desktop/Rusty/Dingling)
-error: could not compile `Dingling` (bin "Dingling") due to 1 previous error
-warning: build failed, waiting for other jobs to finish...
-error: could not compile `Dingling` (bin "Dingling" test) due to 1 previous error
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.08s
