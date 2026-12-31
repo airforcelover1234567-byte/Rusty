@@ -17,7 +17,7 @@ fn main() {
     println!("{}",r3);
 }
 
-fn calculate_length(s: &String) -> usize{ //Giving s as reference which are immutable
+fn calculate_length(s:&String) -> usize{ //Giving s as reference which are immutable
     let length:usize = s.len();
     length
 }
